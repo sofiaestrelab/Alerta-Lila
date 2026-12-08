@@ -31,3 +31,9 @@ html_theme_options = {
     "sticky_navigation": True,
     "titles_only": False,
 }
+
+def destaque_lilas_claro_role(name, rawtext, text, lineno, inliner, options={}, content=[]):
+    node = nodes.inline(rawtext, text, classes=['destaque-lilas-claro'])
+    return [node], []
+
+roles.register_local_role('destaque-lilas-claro', destaque_lilas_claro_role)

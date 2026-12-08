@@ -1,7 +1,7 @@
 Equipe
 ======
 
-O Alerta Lila foi desenvolvido pela **Equipe HexaMind** no Hackathon Conectadas 2026, no Desafio 3: Segurança e Letramento Digital.
+O Alerta Lila foi desenvolvido pela **Equipe HexaMind** no Hackathon Conectadas 2026, Segurança e Letramento Digital.
 
 .. image:: _static/img/equipe.jpg
    :alt: Integrantes da equipe HexaMind sorrindo, em frente aos banners do Hackathon Conectadas
