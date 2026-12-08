@@ -6,9 +6,9 @@ A solução é viável porque cresce por etapas: os módulos evoluem progressiva
 Próximas Etapas
 ---------------
 
-- ampliar a base de conhecimento com casos reais verificados e desidentificados;
-- desenvolver recomendações por perfis de vulnerabilidade;
-- oferecer notificações preventivas contextualizadas, baseadas nos boletins do :term:`CERT.br`;
-- gerar informações agregadas e desidentificadas para a comunidade;
-- aprimorar a acessibilidade e validar a solução com o público-alvo;
-- implementar moderação de conteúdo e reforçar a segurança antes da produção.
+- Ampliar a base de conhecimento com casos reais verificados e desidentificados;
+- Desenvolver recomendações por perfis de vulnerabilidade;
+- Oferecer notificações preventivas contextualizadas, baseadas nos boletins do :term:`CERT.br`;
+- Gerar informações agregadas e desidentificadas para a comunidade;
+- Aprimorar a acessibilidade e validar a solução com o público-alvo;
+- Implementar moderação de conteúdo e reforçar a segurança antes da produção.
