@@ -6,6 +6,7 @@ Ferramentas como o **Golpe Zero** recebem mensagens, links e áudios suspeitos, 
 .. list-table::
    :header-rows: 1
    :widths: 20 40 40
+   :class: quebra-linha-ultima-coluna
 
    * -
      - Apps como o Golpe Zero

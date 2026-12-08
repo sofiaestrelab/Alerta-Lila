@@ -19,7 +19,7 @@ Contexto
      - HexaMind
    * - **Desafio**
      - 3: Segurança e Letramento Digital
-   * - **Código do protótipo**
+   * - **Repositório do protótipo**
      - `beatrizamc/hackathon-hexamind <https://github.com/beatrizamc/hackathon-hexamind>`_
 
 Impacto Esperado
@@ -27,10 +27,10 @@ Impacto Esperado
 
 O impacto vai além de evitar uma transferência indevida. O projeto busca:
 
-- reduzir a vulnerabilidade digital;
-- incentivar a busca por ajuda;
-- ampliar o acesso à informação;
-- transformar mulheres em multiplicadoras de conhecimento.
+- Reduzir a vulnerabilidade digital;
+- Incentivar a busca por ajuda;
+- Ampliar o acesso à informação;
+- Transformar mulheres em multiplicadoras de conhecimento.
 
 .. tip::
 

@@ -66,3 +66,11 @@ footer a { color: #6A1FD0; }
   display: inline-block; width: 4.5em; height: 1.4em; vertical-align: middle;
   border: 1px solid #A1A3A6; border-radius: 3px;
 }
+
+/*Quebra a linha das colunas 2 e ultima */
+table.quebra-linha-dois-ultima :is(td, th):nth-child(2),
+table.quebra-linha-dois-ultima :is(td, th):last-child {
+  white-space: normal !important;
+  word-break: break-word !important;
+  overflow-wrap: anywhere !important;
+}

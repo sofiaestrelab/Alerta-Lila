@@ -6,19 +6,19 @@ O projeto tem como referência as diretrizes :term:`WCAG` e princípios de **UX*
 Presente no Protótipo
 ---------------------
 
-- ampliação do tamanho das letras;
-- leitura em voz alta de conteúdos e roteiros;
-- ditado por microfone, quando disponível no navegador;
-- interface responsiva, navegação guiada por etapas e linguagem acessível;
-- rótulos e recursos de acessibilidade semântica.
+- Ampliação do tamanho das letras;
+- Leitura em voz alta de conteúdos e roteiros;
+- Ditado por microfone, quando disponível no navegador;
+- Interface responsiva, navegação guiada por etapas e linguagem acessível;
+- Rótulos e recursos de acessibilidade semântica.
 
 Planejado como Evolução
 -----------------------
 
-- ajuste de contraste;
-- modos claro e escuro;
-- tutoriais interativos;
-- chat por voz mais completo.
+- Ajuste de contraste;
+- Modos claro e escuro;
+- Tutoriais interativos;
+- Chat por voz mais completo.
 
 .. warning::
 
