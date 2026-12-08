@@ -11,18 +11,10 @@ O Alerta Lila foi desenvolvido pela **Equipe HexaMind** no Hackathon Conectadas 
 Integrantes
 -----------
 
-- Beatriz Amaral Carneiro 
-  `linkedin: beatrizamcarneiro <https://www.linkedin.com/in/beatrizamcarneiro/>`
-  
-- Anne Stefanie Fernandes da Cruz
-  `linkedin: annestefanie <https://www.linkedin.com/in/annestefanie/>`
-
-- Maria Eduarda Diniz Coelho da Fonseca
-  `linkedin: maria-eduarda-diniz-coelho-da-fonseca-61b14a365 <https://www.linkedin.com/in/maria-eduarda-diniz-coelho-da-fonseca-61b14a365/>`_
-
-- Sofia Estrela Bernardes
-  `linkedin: sofiaestrelab <https://www.linkedin.com/in/sofiaestrelab/>`
-
+- Beatriz Amaral Carneiro: `linkedin: beatrizamcarneiro <https://www.linkedin.com/in/beatrizamcarneiro/>`_
+- Anne Stefanie Fernandes da Cruz: `linkedin: annestefanie <https://www.linkedin.com/in/annestefanie/>`_
+- Maria Eduarda Diniz Coelho da Fonseca: `linkedin: maria-eduarda-diniz-coelho-da-fonseca-61b14a365 <https://www.linkedin.com/in/maria-eduarda-diniz-coelho-da-fonseca-61b14a365/>`_
+- Sofia Estrela Bernardes: `linkedin: sofiaestrelab <https://www.linkedin.com/in/sofiaestrelab/>`_
 
 Links
 -----
