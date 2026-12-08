@@ -32,6 +32,6 @@ O impacto vai além de evitar uma transferência indevida. O projeto busca:
 - Ampliar o acesso à informação;
 - Transformar mulheres em multiplicadoras de conhecimento.
 
-.. tip::
+.. important::
 
    Nenhuma mulher precisa enfrentar sozinha a dúvida, o medo ou as consequências de um golpe.
