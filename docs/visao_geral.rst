@@ -5,7 +5,7 @@ O Alerta Lila é uma aplicação web voltada à segurança e ao letramento digit
 
 A **Lila** é representada por uma raposa digital (*estratégia e astúcia*) que guia e protege as usuárias. Mais do que identificar ameaças, o projeto quer tornar a segurança digital acessível, reduzir o medo de pedir ajuda e fortalecer a autonomia das mulheres no ambiente virtual.
 
-    **Lema:** Segurança digital é um direito para todos e não um privilégio de quem entende de tecnologia.
+    :destaque-lilas-claro: `**Lema:** Segurança digital é um direito para todos e não um privilégio de quem entende de tecnologia.`
 
 Contexto
 --------
