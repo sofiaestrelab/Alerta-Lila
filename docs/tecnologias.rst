@@ -63,8 +63,8 @@ A identidade é lilás, com a raposa como símbolo de **estratégia e astúcia**
 .. raw:: html
 
    <div class="lila-grid">
-     <div class="lila-card" style="text-align:center"><img src="_static/logo.png" alt="Logo do Alerta Lila" style="width:120px;border-radius:20px"><p style="margin-top:.6rem">Logo</p></div>
-     <div class="lila-card" style="text-align:center"><img src="_static/mascote.png" alt="Mascote Raposa Digital" style="width:120px;border-radius:20px"><p style="margin-top:.6rem">Mascote: Raposa Digital</p></div>
+     <div class="lila-card" style="text-align:center"><img src="_static/img/logo.png" alt="Logo do Alerta Lila" style="width:120px;border-radius:20px"><p style="margin-top:.6rem">Logo</p></div>
+     <div class="lila-card" style="text-align:center"><img src="_static/img/mascote.png" alt="Mascote Raposa Digital" style="width:120px;border-radius:20px"><p style="margin-top:.6rem">Mascote: Raposa Digital</p></div>
    </div>
    <div class="lila-grid">
      <div class="lila-card" style="background:#DFF1A3;color:#1b1230"><p><strong>#DFF1A3</strong><br>Lima</p></div>

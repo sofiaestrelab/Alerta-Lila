@@ -5,7 +5,7 @@ Alerta Lila
 
    <div class="lila-hero">
      <div class="lila-hero-text">
-       <img class="lila-logo" src="_static/logo.png" alt="Logo do Alerta Lila, uma raposa estilizada em branco sobre fundo roxo">
+       <img class="lila-logo" src="_static/img/logo.png" alt="Logo do Alerta Lila, uma raposa estilizada em branco sobre fundo roxo">
        <h2>Alerta Lila</h2>
        <p>Plataforma web de segurança e letramento digital para mulheres: prevenção de golpes, acolhimento pós-golpe e comunidade.</p>
        <p class="lila-tagline">Segurança digital é um direito para todos e não um privilégio de quem entende de tecnologia.</p>
@@ -14,7 +14,7 @@ Alerta Lila
          <a class="lila-btn ghost" href="equipe.html">Equipe HexaMind</a>
        </div>
      </div>
-     <img class="lila-mascot" src="_static/mascote.png" alt="Lila, a Raposa Digital: mascote do projeto, com um lenço preto com cadeado">
+     <img class="lila-mascot" src="_static/img/mascote.png" alt="Lila, a Raposa Digital: mascote do projeto, com um lenço preto com cadeado">
    </div>
 
 Documentação do projeto desenvolvido no **Hackathon Conectadas 2026**, pela **Equipe HexaMind**, no **Desafio 3: Segurança e Letramento Digital**.

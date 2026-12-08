@@ -3,7 +3,7 @@ Visão geral
 
 .. raw:: html
 
-   <img class="lila-mascot-side" src="_static/mascote.png" alt="Lila, a Raposa Digital (estratégia e astúcia)">
+   <img class="lila-mascot-side" src="_static/img/mascote.png" alt="Lila, a Raposa Digital (estratégia e astúcia)">
 
 O **Alerta Lila** é uma aplicação web voltada à segurança e ao letramento digital de mulheres. A proposta é usar a tecnologia para **prevenir golpes**, ajudar a **reconhecer situações de risco** e oferecer **acolhimento e instruções práticas** quando a fraude já aconteceu.
 

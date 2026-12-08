@@ -5,7 +5,7 @@ Quatro mulheres desenvolvendo tecnologia para proteger outras mulheres, no **Hac
 
 .. raw:: html
 
-   <img class="lila-team-photo" src="_static/equipe.jpg" alt="Foto das quatro integrantes da equipe HexaMind sorrindo, em frente aos banners do Hackathon Conectadas">
+   <img class="lila-team-photo" src="_static/img/equipe.jpg" alt="Foto das quatro integrantes da equipe HexaMind sorrindo, em frente aos banners do Hackathon Conectadas">
 
    <div class="lila-grid lila-team">
      <div class="lila-card lila-member"><div class="lila-avatar">BC</div><div><strong>Beatriz Amaral Carneiro</strong><span>Equipe HexaMind</span></div></div>
