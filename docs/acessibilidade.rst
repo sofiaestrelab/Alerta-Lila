@@ -1,9 +1,9 @@
-Acessibilidade e experiência
-============================
+Acessibilidade e Experiência da Usuária
+=======================================
 
-O projeto tem como referência as diretrizes **WCAG** e princípios de **UX**, considerando diferentes níveis de letramento digital.
+O projeto tem como referência as diretrizes :term:`WCAG` e princípios de **UX**, considerando diferentes níveis de letramento digital.
 
-Presente no protótipo
+Presente no Protótipo
 ---------------------
 
 - ampliação do tamanho das letras;
@@ -12,7 +12,7 @@ Presente no protótipo
 - interface responsiva, navegação guiada por etapas e linguagem acessível;
 - rótulos e recursos de acessibilidade semântica.
 
-Planejado como evolução
+Planejado como Evolução
 -----------------------
 
 - ajuste de contraste;

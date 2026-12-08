@@ -1,11 +1,7 @@
-Visão geral
+Visão Geral
 ===========
 
-.. raw:: html
-
-   <img class="lila-mascot-side" src="_static/img/mascote.png" alt="Lila, a Raposa Digital (estratégia e astúcia)">
-
-O **Alerta Lila** é uma aplicação web voltada à segurança e ao letramento digital de mulheres. A proposta é usar a tecnologia para **prevenir golpes**, ajudar a **reconhecer situações de risco** e oferecer **acolhimento e instruções práticas** quando a fraude já aconteceu.
+O Alerta Lila é uma aplicação web voltada à segurança e ao letramento digital de mulheres. A proposta é usar a tecnologia para **prevenir golpes**, ajudar a **reconhecer situações de risco** e oferecer **acolhimento e instruções práticas** quando a fraude já aconteceu.
 
 A **Lila** é representada por uma raposa digital (*estratégia e astúcia*) que guia e protege as usuárias. Mais do que identificar ameaças, o projeto quer tornar a segurança digital acessível, reduzir o medo de pedir ajuda e fortalecer a autonomia das mulheres no ambiente virtual.
 
@@ -26,7 +22,7 @@ Contexto
    * - **Código do protótipo**
      - `beatrizamc/hackathon-hexamind <https://github.com/beatrizamc/hackathon-hexamind>`_
 
-Impacto esperado
+Impacto Esperado
 ----------------
 
 O impacto vai além de evitar uma transferência indevida. O projeto busca:
@@ -38,4 +34,4 @@ O impacto vai além de evitar uma transferência indevida. O projeto busca:
 
 .. tip::
 
-   **Nenhuma mulher precisa enfrentar sozinha** a dúvida, o medo ou as consequências de um golpe.
+   Nenhuma mulher precisa enfrentar sozinha a dúvida, o medo ou as consequências de um golpe.

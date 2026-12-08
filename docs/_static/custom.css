@@ -1,19 +1,68 @@
-/* Ajustes finos além das variáveis do tema */
-h1, h2, h3 {
-  color: var(--color-brand-primary);
+/* Alerta Lila - só cores sobre o tema sphinx_rtd_theme.
+   Fontes e tamanhos continuam os padrões do tema.
+   Paleta: roxo #6A1FD0 / #3F0099 | lilás #D9ABEC | lavanda #E8E4F5
+           lima #DFF1A3 | cinza #A1A3A6 | preto #000000              */
+
+/* Cabeçalho e menu lateral */
+.wy-side-nav-search, .wy-nav-top { background: #6A1FD0; }
+.wy-side-nav-search > a img.logo { width: 130px; }
+.wy-side-nav-search input[type=text] { border-color: #3F0099; }
+.wy-side-nav-search > div.version { color: #E8E4F5; }
+.wy-nav-side { background: #1b1230; }
+.wy-menu-vertical header,
+.wy-menu-vertical p.caption { color: #DFF1A3; }
+.wy-menu-vertical a { color: #D9ABEC; }
+.wy-menu-vertical a:hover { background-color: #3F0099; color: #fff; }
+.wy-menu-vertical li.current { background: #E8E4F5; }
+.wy-menu-vertical li.current > a { background: #E8E4F5; color: #3F0099; border-color: #D9ABEC; }
+.wy-menu-vertical li.current a { color: #3F0099; border-color: #D9ABEC; }
+.wy-menu-vertical li.current a:hover { background: #D9ABEC; }
+.wy-menu-vertical li.toctree-l1.current > a { border-top-color: #D9ABEC; border-bottom-color: #D9ABEC; }
+.wy-menu-vertical li.toctree-l2.current > a,
+.wy-menu-vertical li.toctree-l2.current li.toctree-l3 > a { background: #D9ABEC88; }
+.wy-nav-content-wrap, .wy-nav-content { background: #fff; }
+.wy-nav-content-wrap { background: #F6F2FB; }
+
+/* Links e destaques no conteúdo */
+a, .rst-content a:visited { color: #6A1FD0; }
+a:hover { color: #3F0099; }
+.rst-content a.reference.internal:visited { color: #6A1FD0; }
+.rst-content code.literal,
+.rst-content tt.literal { color: #3F0099; }
+.rst-content .highlighted { background: #DFF1A3; }
+footer { color: #6b6578; }
+footer a { color: #6A1FD0; }
+.rst-footer-buttons .btn { border-color: #D9ABEC; }
+.btn-neutral { background-color: #E8E4F5 !important; color: #3F0099 !important; }
+
+/* Tabelas */
+.rst-content table.docutils thead th,
+.wy-table thead th {
+  background: #E8E4F5;
+  color: #3F0099;
+  border-color: #D9ABEC;
+}
+.wy-table-odd td,
+.wy-table-striped tr:nth-child(2n-1) td,
+.rst-content table.docutils:not(.field-list) tr:nth-child(2n-1) td {
+  background-color: #F6F2FB;
 }
 
-.sidebar-brand-text {
-  font-weight: 700;
-  letter-spacing: 0.03em;
-}
+/* Avisos (note, tip, warning...) */
+.rst-content .note, .rst-content .seealso { background: #E8E4F5; }
+.rst-content .note .admonition-title,
+.rst-content .seealso .admonition-title { background: #6A1FD0; }
+.rst-content .tip, .rst-content .hint { background: #F3FAD8; }
+.rst-content .tip .admonition-title,
+.rst-content .hint .admonition-title { background: #9BBF2A; }
+.rst-content .important { background: #E8E4F5; }
+.rst-content .important .admonition-title { background: #3F0099; }
 
-a.reference.internal:hover {
-  text-decoration: underline;
-  text-decoration-color: var(--color-brand-primary);
-}
+/* Imagens nunca estouram a coluna */
+.rst-content img { max-width: 100%; height: auto; }
 
-/* Caixas de destaque (admonitions) na cor do projeto */
-.admonition {
-  border-left: 4px solid var(--color-brand-primary);
+/* Amostras de cor da página Identidade Visual */
+.swatch {
+  display: inline-block; width: 4.5em; height: 1.4em; vertical-align: middle;
+  border: 1px solid #A1A3A6; border-radius: 3px;
 }

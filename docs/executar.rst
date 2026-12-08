@@ -1,7 +1,10 @@
-Como executar localmente
+Como Executar Localmente
 ========================
 
 **Pré-requisitos:** Python 3.10 ou superior, pip e um navegador atualizado. O acesso à API Gemini é opcional e exige internet e chave própria.
+
+Instalação e Execução
+---------------------
 
 .. code-block:: powershell
    :caption: Windows (PowerShell)
@@ -23,9 +26,9 @@ Acesse http://localhost:5001 no navegador.
 
 .. warning::
 
-   **Não abra o HTML diretamente.** A interface depende do servidor Flask.
+   Não abra o HTML diretamente: a interface depende do servidor Flask.
 
-Configuração opcional da IA
+Configuração Opcional da IA
 ---------------------------
 
 Defina as variáveis **antes** de iniciar o servidor:

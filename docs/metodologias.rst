@@ -1,4 +1,4 @@
-Metodologias de planejamento
+Metodologias de Planejamento
 ============================
 
 Além das plataformas, o planejamento do projeto usou:

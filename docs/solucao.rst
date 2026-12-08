@@ -1,27 +1,32 @@
-A solução proposta
+A Solução Proposta
 ==================
 
 A Lila é uma plataforma de **prevenção, orientação e comunidade digital**, com um agente de IA especializado em golpes, pensado para oferecer uma experiência humanizada e acessível.
 
-Três pilares
+Três Pilares
 ------------
 
-.. raw:: html
+.. list-table::
+   :header-rows: 1
+   :widths: 25 75
 
-   <div class="lila-grid">
-     <div class="lila-card"><h4>Prevenção</h4><p>Ensinar a reconhecer sinais de alerta e evitar novas fraudes.</p></div>
-     <div class="lila-card"><h4>Apoio pós-golpe</h4><p>Orientar a usuária com um plano de ação adaptado ao tipo de incidente.</p></div>
-     <div class="lila-card"><h4>Comunidade</h4><p>Promover troca de experiências e acolhimento por meio de relatos sob pseudônimo.</p></div>
-   </div>
+   * - Pilar
+     - Proposta
+   * - Prevenção
+     - Ensinar a reconhecer sinais de alerta e evitar novas fraudes.
+   * - Apoio pós-golpe
+     - Orientar a usuária com um plano de ação adaptado ao tipo de incidente.
+   * - Comunidade
+     - Promover troca de experiências e acolhimento por meio de relatos sob pseudônimo.
 
-Como a Lila atua
+Como a Lila Atua
 ----------------
 
 1. **Reconhece o perfil:** identifica o perfil de vulnerabilidade de cada mulher. Perfis previstos: consumidora digital frequente, protetora familiar e empreendedora.
 2. **Orienta em segundos:** avalia o link ou a mensagem e explica, em linguagem simples, o que fazer.
-3. **Conecta à comunidade:** relatos anônimos alimentam alertas reais, com base nos boletins do CERT.br.
+3. **Conecta à comunidade:** relatos anônimos alimentam alertas reais, com base nos boletins do :term:`CERT.br`.
 
-Jornadas de usuária (personas)
+Jornadas de Usuária (Personas)
 ------------------------------
 
 **Mariana, 19 anos, consumidora digital frequente.**
@@ -30,7 +35,7 @@ Começou a lidar com dinheiro agora e adora comprar na Shopee. Tem familiaridade
 **Amélia, 60 anos, mãe da Mariana.**
 No dia seguinte, Amélia cai em um golpe. Mariana compartilha a Lila com a mãe, que relata o golpe de forma anônima, recebe o auxílio necessário e o passo a passo da denúncia. Depois, publica a experiência na central de golpes, e a comunidade reconhece o relato e ajuda outras mulheres a evitar o mesmo golpe.
 
-Funcionalidades do protótipo
+Funcionalidades do Protótipo
 ----------------------------
 
 .. list-table::
@@ -60,9 +65,9 @@ Funcionalidades do protótipo
 
 **Categorias iniciais de golpe:** fraudes por Pix, clonagem de WhatsApp, golpes amorosos e chantagem, e compras ou boletos falsos.
 
-Central de alertas da comunidade
+Central de Alertas da Comunidade
 --------------------------------
 
 - **Padrões reais:** alertas gerados a partir de relatos verificados.
-- **Boletins oficiais:** integração com os boletins do CERT.br.
+- **Boletins oficiais:** integração com os boletins do :term:`CERT.br`.
 - **Triagem segura:** regras de segurança para evitar desinformação e links maliciosos.
